@@ -1,6 +1,6 @@
 {
   "reviewDate": "2026-10-30",
-  "modifications": "None. Original downloaded bytes retained.",
+  "modifications": "Original files preserved. Stronger Spanish cleanup provisionally selected with residual engine-like background noise.",
   "recordings": [
     {
       "language": "en",
@@ -13,7 +13,7 @@
       "sha256": "574258e12e5ec96b266da70bcfc788a5479d58d01294263684d8a8e88bd9102e",
       "bytes": 484101,
       "durationSeconds": 20.035918,
-      "status": "unapproved whole-recording audition; no learner integration",
+      "status": "accepted voice; individual cuts pending",
       "coveragePerSource": "1\u201320; no matching zero or lesson narration established"
     },
     {
@@ -27,8 +27,23 @@
       "sha256": "329551f68541f423b85f084b811de7cfea81b1dc467fd38b32f93cd72ab7e880",
       "bytes": 237938,
       "durationSeconds": 38.503039,
-      "status": "unapproved whole-recording audition; no learner integration",
+      "status": "provisionally accepted with residual engine-like background noise",
       "coveragePerSource": "1\u201320; no matching zero or lesson narration established"
     }
-  ]
+  ],
+  "listeningReviewDate": "2026-12-01",
+  "selectedForIntegration": {
+    "en": {
+      "file": "en-enjoypa-count-1-20.mp3",
+      "sha256": "574258e12e5ec96b266da70bcfc788a5479d58d01294263684d8a8e88bd9102e",
+      "status": "accepted voice; individual cuts pending",
+      "reviewDate": "2026-12-01"
+    },
+    "es": {
+      "file": "es-thomasstrohmann-count-1-20-stronger.mp3",
+      "sha256": "60c752bd9ca30910d260806994596dc39be49f2606d0cf7f5ce0cff63ea2d42b",
+      "status": "provisionally accepted with residual engine-like background noise",
+      "reviewDate": "2026-12-01"
+    }
+  }
 }
