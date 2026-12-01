@@ -1,0 +1,189 @@
+{
+  "status": "prepared; individual listening boundaries pending; not active in learner",
+  "source": "assets/audio/human-review/en-enjoypa-count-1-20.mp3",
+  "sourceSha256": "574258e12e5ec96b266da70bcfc788a5479d58d01294263684d8a8e88bd9102e",
+  "method": "Midpoints of 19 measured pauses longer than 300ms; decoded sample cuts; 80ms/120ms silence padding; original speed and gain",
+  "limitation": "Silence detection and decoding do not establish word identity, intact quiet consonants, or absence of next-word carryover. Listening approval still required.",
+  "clips": [
+    {
+      "number": 1,
+      "word": "one",
+      "file": "assets/audio/human-review/en-numbers/number-01.mp3",
+      "startSample": 0,
+      "endSample": 32421,
+      "sampleRate": 44100,
+      "sha256": "13f188a1d7b920fb7d203aea2d19bde89dc047596d0415fa7eae252caa844208"
+    },
+    {
+      "number": 2,
+      "word": "two",
+      "file": "assets/audio/human-review/en-numbers/number-02.mp3",
+      "startSample": 32421,
+      "endSample": 77717,
+      "sampleRate": 44100,
+      "sha256": "92294beadd5bfe15a37336a5d8ff05372408b61b299db411945dce942a4149b6"
+    },
+    {
+      "number": 3,
+      "word": "three",
+      "file": "assets/audio/human-review/en-numbers/number-03.mp3",
+      "startSample": 77717,
+      "endSample": 124636,
+      "sampleRate": 44100,
+      "sha256": "3d0e77ee3975d761f08775c09a0a7e31c160a64411960b63ca5367644474138e"
+    },
+    {
+      "number": 4,
+      "word": "four",
+      "file": "assets/audio/human-review/en-numbers/number-04.mp3",
+      "startSample": 124636,
+      "endSample": 167054,
+      "sampleRate": 44100,
+      "sha256": "81256f2d355291e80ec611456fff2c36fffe4fdf92e324ca35f7baaaabfdce32"
+    },
+    {
+      "number": 5,
+      "word": "five",
+      "file": "assets/audio/human-review/en-numbers/number-05.mp3",
+      "startSample": 167054,
+      "endSample": 212838,
+      "sampleRate": 44100,
+      "sha256": "81f062f28c56979b5ccb5679d5beb721cf32168b117f2a529df67cb2856bdc04"
+    },
+    {
+      "number": 6,
+      "word": "six",
+      "file": "assets/audio/human-review/en-numbers/number-06.mp3",
+      "startSample": 212838,
+      "endSample": 258890,
+      "sampleRate": 44100,
+      "sha256": "b087b49f5cbda0ded71f1361a725ab213acbc2bf17e2ed190196204cc6982a61"
+    },
+    {
+      "number": 7,
+      "word": "seven",
+      "file": "assets/audio/human-review/en-numbers/number-07.mp3",
+      "startSample": 258890,
+      "endSample": 302088,
+      "sampleRate": 44100,
+      "sha256": "0c0a6618cbf8971b56725d2d5e7f21e361863fa429222fbfad9ac9810b68da83"
+    },
+    {
+      "number": 8,
+      "word": "eight",
+      "file": "assets/audio/human-review/en-numbers/number-08.mp3",
+      "startSample": 302088,
+      "endSample": 345271,
+      "sampleRate": 44100,
+      "sha256": "607827bccec7deeead006aa381e4aa2dea7768e64ea5ea55e69f0744492f5e3c"
+    },
+    {
+      "number": 9,
+      "word": "nine",
+      "file": "assets/audio/human-review/en-numbers/number-09.mp3",
+      "startSample": 345271,
+      "endSample": 388868,
+      "sampleRate": 44100,
+      "sha256": "d329da44aced71f5a9528f911ac558428f5f177082d8394bc32bc2e097a5d4f2"
+    },
+    {
+      "number": 10,
+      "word": "ten",
+      "file": "assets/audio/human-review/en-numbers/number-10.mp3",
+      "startSample": 388868,
+      "endSample": 429556,
+      "sampleRate": 44100,
+      "sha256": "2c09a7a94c00542234079c060dd8f23b4773fa741f1c7d5bb1191b7eab035c08"
+    },
+    {
+      "number": 11,
+      "word": "eleven",
+      "file": "assets/audio/human-review/en-numbers/number-11.mp3",
+      "startSample": 429556,
+      "endSample": 475755,
+      "sampleRate": 44100,
+      "sha256": "9fc0ae03cb9ff4cc73dee5b48bff724bd412c9c6e79aad1bd13c753ed9857a2d"
+    },
+    {
+      "number": 12,
+      "word": "twelve",
+      "file": "assets/audio/human-review/en-numbers/number-12.mp3",
+      "startSample": 475755,
+      "endSample": 522183,
+      "sampleRate": 44100,
+      "sha256": "0c547cc81f9beed4a476433cb9d80fa1125f11ccec3f4c174230b05c931605cf"
+    },
+    {
+      "number": 13,
+      "word": "thirteen",
+      "file": "assets/audio/human-review/en-numbers/number-13.mp3",
+      "startSample": 522183,
+      "endSample": 569199,
+      "sampleRate": 44100,
+      "sha256": "42bb3551f7e0b74932b047274c44c78009ca76c75cb4d9d1c0c982b1ce65abeb"
+    },
+    {
+      "number": 14,
+      "word": "fourteen",
+      "file": "assets/audio/human-review/en-numbers/number-14.mp3",
+      "startSample": 569199,
+      "endSample": 612292,
+      "sampleRate": 44100,
+      "sha256": "de203daa2f58177ebc02ec15b4810d86ef4775e6055e2c44ef57c43b0dc8aba8"
+    },
+    {
+      "number": 15,
+      "word": "fifteen",
+      "file": "assets/audio/human-review/en-numbers/number-15.mp3",
+      "startSample": 612292,
+      "endSample": 655874,
+      "sampleRate": 44100,
+      "sha256": "3ff87a18ee71123292850a87be22f3fa40a1a690a38fa0aa36a6fb5a336423a9"
+    },
+    {
+      "number": 16,
+      "word": "sixteen",
+      "file": "assets/audio/human-review/en-numbers/number-16.mp3",
+      "startSample": 655874,
+      "endSample": 700614,
+      "sampleRate": 44100,
+      "sha256": "d0be8f1153d96445821d932c3d7db95b4b0427ad93a65f343651ec3a38a9a16d"
+    },
+    {
+      "number": 17,
+      "word": "seventeen",
+      "file": "assets/audio/human-review/en-numbers/number-17.mp3",
+      "startSample": 700614,
+      "endSample": 745445,
+      "sampleRate": 44100,
+      "sha256": "141f9a67f1e5a7f979c13d56a28ead198130dd18a3c7c5a2c79a1b7c322a4da4"
+    },
+    {
+      "number": 18,
+      "word": "eighteen",
+      "file": "assets/audio/human-review/en-numbers/number-18.mp3",
+      "startSample": 745445,
+      "endSample": 789517,
+      "sampleRate": 44100,
+      "sha256": "e39514cf21d700b272fa1011424cac05f7e5e35cd27d7428335aaac2177fba04"
+    },
+    {
+      "number": 19,
+      "word": "nineteen",
+      "file": "assets/audio/human-review/en-numbers/number-19.mp3",
+      "startSample": 789517,
+      "endSample": 832544,
+      "sampleRate": 44100,
+      "sha256": "fa2755a4aa0dcd63fccd2773d1c18699d85bce68805e973c07f90d26919e8911"
+    },
+    {
+      "number": 20,
+      "word": "twenty",
+      "file": "assets/audio/human-review/en-numbers/number-20.mp3",
+      "startSample": 832544,
+      "endSample": 882000,
+      "sampleRate": 44100,
+      "sha256": "eb2593b0eea23c7950f3fd1dab0f5330d5868411e9e94082f4db0325b39e5ee5"
+    }
+  ]
+}
